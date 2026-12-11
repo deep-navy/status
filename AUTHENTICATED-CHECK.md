@@ -34,7 +34,7 @@ password and authenticate; do not insert database rows or add admin group member
 
 Using that website session:
 
-1. Call `AccountService/GetMe` to create the ordinary customer/billing profile.
+1. The first account call (`BillingService/GetPlan`) creates the ordinary customer/billing profile.
 2. Call `ToolSettingsService/ListMyTools`; turn every tool off except `energy_search` using
    `SetMyToolEnabled`. Verify effective access is exactly that tool before issuing a key.
 3. Create an ordinary tool key via `AccountService/CreateApiKey`, with a rate cap and an
@@ -115,7 +115,8 @@ The Cognito [password choice flow](https://docs.aws.amazon.com/cognito/latest/de
 
 New tools default to enabled for existing customers. After the migration is live,
 reconcile the dedicated synthetic account through its ordinary ToolSettingsService
-API, then dispatch one `Authenticated MCP check` run. Do not change database rows,
+API, then dispatch one `Authenticated MCP check` run. Until then the probe fails with
+`credential_scope_mismatch`. Do not change database rows,
 rotate the installed key, borrow a customer's credential or weaken the probe's
 exact tool-list check.
 

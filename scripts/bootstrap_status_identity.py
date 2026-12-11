@@ -66,7 +66,7 @@ def run(args):
         auth = cognito.respond_to_auth_challenge(ClientId=args.client_id, ChallengeName='PASSWORD', Session=auth['Session'], ChallengeResponses={'USERNAME': args.username, 'PASSWORD': password})
     token = auth['AuthenticationResult']['AccessToken']
     call = lambda service, method, body={}: account_call(token, service, method, body)
-    customer = call('account.v1.AccountService', 'GetMe')['customer']
+    # The first account call creates the customer profile (GetMe was removed in platform #499).
     plan = call('billing.v1.BillingService', 'GetPlan')['plan']
     if plan['code'] not in ('free', 'preview') or int(plan.get('amountCents', 0)) != 0 or int(plan['calls']['included']) < 1000 or not plan['calls'].get('hardCap'):
         raise RuntimeError('plan_not_zero_priced_with_sufficient_hard_cap')
@@ -87,7 +87,7 @@ def run(args):
         call('account.v1.AccountService', 'RevokeApiKey', {'id': issued['key']['id']})
         raise
     # Safe IDs and plan evidence only; keep this output in private operator records.
-    print(json.dumps({'status': 'PASS', 'customerId': customer['id'], 'keyId': issued['key']['id'], 'plan': plan['code'], 'includedCalls': plan['calls']['included'], 'effectiveTools': effective, 'secretStored': True}))
+    print(json.dumps({'status': 'PASS', 'keyId': issued['key']['id'], 'plan': plan['code'], 'includedCalls': plan['calls']['included'], 'effectiveTools': effective, 'secretStored': True}))
 
 
 def main():
