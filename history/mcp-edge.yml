@@ -1,7 +1,7 @@
 url: https://mcp.deep.navy/mcp
-status: up
-code: 401
-responseTime: 404
-lastUpdated: 2026-12-21T01:47:16.768Z
+status: down
+code: 405
+responseTime: 324
+lastUpdated: 2026-12-21T07:57:51.051Z
 startTime: 2026-10-08T00:31:52.080Z
 generator: Upptime <https://github.com/upptime/upptime>
