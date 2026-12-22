@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 422,
-    "timeDay": 536,
-    "timeWeek": 447,
-    "timeMonth": 414,
-    "timeYear": 422,
+    "time": 420,
+    "timeDay": 308,
+    "timeWeek": 391,
+    "timeMonth": 420,
+    "timeYear": 420,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 477,
-    "timeDay": 558,
-    "timeWeek": 407,
-    "timeMonth": 477,
-    "timeYear": 477,
+    "time": 460,
+    "timeDay": 265,
+    "timeWeek": 373,
+    "timeMonth": 460,
+    "timeYear": 460,
     "dailyMinutesDown": {}
   },
   {
@@ -41,17 +41,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/mcp.deep.navy.ico",
     "slug": "mcp-edge",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 347,
-    "timeDay": 364,
-    "timeWeek": 309,
-    "timeMonth": 330,
-    "timeYear": 347,
-    "dailyMinutesDown": {}
+    "uptime": "98.80%",
+    "uptimeDay": "9.79%",
+    "uptimeWeek": "87.11%",
+    "uptimeMonth": "97.03%",
+    "uptimeYear": "98.80%",
+    "time": 345,
+    "timeDay": 256,
+    "timeWeek": 303,
+    "timeMonth": 333,
+    "timeYear": 345,
+    "dailyMinutesDown": {
+      "2026-12-22": 337,
+      "2026-12-21": 962
+    }
   },
   {
     "name": "OAuth resource discovery",
@@ -64,11 +67,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 267,
-    "timeDay": 360,
-    "timeWeek": 264,
-    "timeMonth": 257,
-    "timeYear": 267,
+    "time": 266,
+    "timeDay": 200,
+    "timeWeek": 217,
+    "timeMonth": 263,
+    "timeYear": 266,
     "dailyMinutesDown": {}
   }
 ]
